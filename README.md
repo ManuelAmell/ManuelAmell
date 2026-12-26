@@ -134,16 +134,14 @@ I'm a Systems Engineering student in Cartagena, Colombia. I build software peopl
 
 **More projects**
 
-| Project | What it does | Stack |
-|---|---|---|
-| **[🚦 PeajeSys](https://github.com/ManuelAmell/PeajeSys)** | Toll-station management and revenue auditing: RFID tele-toll, dynamic rates, immutable audit trail via triggers | `PostgreSQL` `C# / .NET` `TypeScript` |
-| **[🛰️ Imágenes Espectrales](https://github.com/ManuelAmell/Imagenes-Espectrales)** | Material detection in hyperspectral images of Cartagena (380 bands) using spectral arc length | `Python` `NumPy` `scikit-learn` |
-| **[🎬 AniMDB](https://github.com/ManuelAmell/animdb)** | Anime and film tracker for web and desktop, with imports from AniList, MAL, Trakt and Letterboxd | `TypeScript` `SQLite` `Electron` |
-| **[🌴 Conéctate Cartagena](https://github.com/ManuelAmell/Hackathon-Cursor-Conectate-Cartagena)** | Cursor Hackathon: connects young people in Cartagena with jobs, training and open calls | `React 19` `Vite` `Gemini` |
-| **[🚤 Tierra Bomba Lancha Racing](https://github.com/ManuelAmell/Supabase-Hackathon-3er-place)** | 3rd place, Supabase Hackathon: 2D boat racing with a live leaderboard and cloud saves | `Phaser` `Supabase` |
-| **[🛡️ Paladines de la Vida](https://github.com/ManuelAmell/paladines-de-la-vida)** | Social-impact platform prototype for the *Tapotón* campaign (Universidad del Atlántico) | `Next.js` `shadcn/ui` `Recharts` |
-| **[🎙️ SARITA](https://github.com/ManuelAmell/SARITA)** | Bilingual voice for your coding agent: a TTS hook with barge-in for the Antigravity IDE | `Python` `uv` |
-| **[🧩 libreuml-diagram-skill](https://github.com/ManuelAmell/libreuml-diagram-skill)** | Agent skill that turns Java projects into LibreUML class diagrams | `Python` `Java` |
+- **[🚦 PeajeSys](https://github.com/ManuelAmell/PeajeSys)**: Toll-station management and revenue auditing: RFID tele-toll, dynamic rates, immutable audit trail via triggers `PostgreSQL` `C# / .NET` `TypeScript`
+- **[🛰️ Imágenes Espectrales](https://github.com/ManuelAmell/Imagenes-Espectrales)**: Material detection in hyperspectral images of Cartagena (380 bands) using spectral arc length `Python` `NumPy` `scikit-learn`
+- **[🎬 AniMDB](https://github.com/ManuelAmell/animdb)**: Anime and film tracker for web and desktop, with imports from AniList, MAL, Trakt and Letterboxd `TypeScript` `SQLite` `Electron`
+- **[🌴 Conéctate Cartagena](https://github.com/ManuelAmell/Hackathon-Cursor-Conectate-Cartagena)**: Cursor Hackathon: connects young people in Cartagena with jobs, training and open calls `React 19` `Vite` `Gemini`
+- **[🚤 Tierra Bomba Lancha Racing](https://github.com/ManuelAmell/Supabase-Hackathon-3er-place)**: 3rd place, Supabase Hackathon: 2D boat racing with a live leaderboard and cloud saves `Phaser` `Supabase`
+- **[🛡️ Paladines de la Vida](https://github.com/ManuelAmell/paladines-de-la-vida)**: Social-impact platform prototype for the *Tapotón* campaign (Universidad del Atlántico) `Next.js` `shadcn/ui` `Recharts`
+- **[🎙️ SARITA](https://github.com/ManuelAmell/SARITA)**: Bilingual voice for your coding agent: a TTS hook with barge-in for the Antigravity IDE `Python` `uv`
+- **[🧩 libreuml-diagram-skill](https://github.com/ManuelAmell/libreuml-diagram-skill)**: Agent skill that turns Java projects into LibreUML class diagrams `Python` `Java`
 
 <details>
 <summary><b>🧪 The lab: <a href="https://github.com/ManuelAmell/Programming-Exercises">Programming-Exercises</a></b> (where it all started, Apr 2025)</summary>
