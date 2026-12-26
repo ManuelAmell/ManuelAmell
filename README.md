@@ -252,12 +252,15 @@ Also: [**AmellCode++**](https://github.com/ManuelAmell/AmellCode-), my first min
 <img src="./assets/section-achievements.svg" width="100%" alt="05 // ACHIEVEMENTS" />
 
 ```diff
++ 🥇 1st place: CTF Noche Bug-ena 2026          → Team AREPATECH · Red vs Blue final champions
 + 🏆 3rd place: Supabase Hackathon            → Tierra Bomba Lancha Racing
 + ⚡ Cursor Hackathon builder                  → Conéctate Cartagena
 + 🛡 CTW Hackathon 2026                        → PhiShield
 + 🎓 Tools for CEIS (Student Council, UdeC)    → CEIS_HUB · CEISync · QQSI
 + 🚀 Real software for local businesses             → retail · food · fitness
 ```
+
+> 🚩 **[CTF Noche Bug-ena 2026](https://github.com/ManuelAmell/ctf-noche-bugena-2026)** (VDP.DO × Birdtur): 1st in the final ranking with **9,567 points**, and champions of the attack-defense Grand Final, capturing 2 of 3 flags. Played with `@nosedimetuxd` as team **AREPATECH**. Writeups in the repo · [verify certificate](https://vdp.do/verify/LOR-2026-VZHZ6EX6)
 
 <img src="./assets/section-telemetry.svg" width="100%" alt="06 // TELEMETRY" />
 
