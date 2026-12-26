@@ -20,6 +20,8 @@
 
 I'm a Systems Engineering student in Cartagena, Colombia. I build software people use at work: gym management, restaurant point of sale, invoice digitizing with vision AI, and the homelab some of it runs on. Lately I also work with AI agent workflows and offensive security, and my team won the **CTF Noche Bug-ena 2026**.
 
+**💼 Open to work** as a software developer: full-stack, backend or AI tooling. Reach me by [email](mailto:manuelfcoamell@gmail.com) or on [LinkedIn](https://www.linkedin.com/in/manuel-amell-19b4a0398).
+
 <img src="./assets/section-arsenal.svg" width="100%" alt="02 // ARSENAL" />
 
 <div align="center">
@@ -215,7 +217,7 @@ Also: [**AmellCode++**](https://github.com/ManuelAmell/AmellCode-), my first min
 <div align="center">
 
 ![Followers](https://img.shields.io/github/followers/ManuelAmell?style=flat-square&color=185FA5&label=FOLLOWERS&labelColor=020B1A)
-![Status](https://img.shields.io/badge/STATUS-BUILDING-00E5FF?style=flat-square&labelColor=020B1A)
+![Status](https://img.shields.io/badge/STATUS-OPEN_TO_WORK-00E5FF?style=flat-square&labelColor=020B1A)
 
 </div>
 
