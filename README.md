@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="MANUEL AMELL — Systems Engineering Student · Full-stack & AI tooling · Cartagena, CO" />
+<img src="./assets/hero-cartagena.svg" width="100%" alt="Manuel Amell — Systems Engineering Student · Full-stack & AI tooling · 1st place CTF Noche Bug-ena 2026 · Cartagena, Colombia" />
 
 <br/>
 
@@ -15,7 +15,7 @@
 <img src="./assets/section-identity.svg" width="100%" alt="01 // IDENTITY" />
 
 <p align="center">
-<img src="./manuel-ascii.svg" width="49%" alt="Manuel Amell — ASCII portrait" />
+<img src="./assets/portrait-loop.svg" width="49%" alt="Manuel Amell — ASCII portrait" />
 <img src="./assets/neofetch.svg" width="49%" alt="neofetch: Manuel Amell · Cartagena, Colombia · Systems Engineering · TS, Python, C++, Java, C#, SQL" />
 </p>
 
