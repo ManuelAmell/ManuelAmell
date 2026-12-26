@@ -80,9 +80,9 @@ I'm a Systems Engineering student in Cartagena, Colombia. I build software peopl
 **🤖 How I work with AI**
 
 - **Multi-agent orchestration:** I run Claude Code, Codex, Antigravity, OpenCode and Command Code side by side in **Orca**, each with its own role (recon, reasoning, execution, review) and a fallback order for when one runs out of quota. We used this setup at the CTF.
-- **MCP servers:** Context7 for current docs, computer-use and cua-driver for desktop control, DaVinci Resolve for video. I also built one: [Recall](https://github.com/ManuelAmell/Recall), a memory server for agents.
+- **MCP servers:** Context7 for current docs, computer-use and cua-driver for desktop control, DaVinci Resolve for video. My team also built one: [Recall](https://github.com/ManuelAmell/Recall), a memory server for agents.
 - **Skills, hooks and specs:** shared instructions across agents, reusable skills like [libreuml-diagram-skill](https://github.com/ManuelAmell/libreuml-diagram-skill), and voice hooks like [SARITA](https://github.com/ManuelAmell/SARITA).
-- **Local models:** quantized GGUF models in LM Studio, sized to fit a laptop GPU.
+- **Local models:** quantized GGUF models running on my own laptop with LM Studio.
 - **LLMs inside products:** structured outputs, vision extraction and rule-based validation with human review.
 
 <img src="./assets/section-deployed.svg" width="100%" alt="03 // DEPLOYED" />
