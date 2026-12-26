@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="342" viewBox="0 0 1200 342" role="img" aria-label="Code by language: TypeScript 52%, C++ 13%, Python 11%, C# 8%, JavaScript 7%, Java 4%" font-family="'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <rect x=".5" y=".5" width="1199" height="341" rx="12" fill="#020B1A" stroke="#185FA5"/>
+  <text x="48" y="52" font-size="20" fill="#B5D4F4">Code by language, public repos</text><text x="1152" y="52" text-anchor="end" font-size="18" fill="#5A8DBF">notebooks and markup excluded</text>
+  <text x="48" y="98" font-size="20" fill="#E8EEF7">TypeScript</text><path d="M250 82h776.0q4 0 4 4v12q0 4 -4 4h-776.0z" fill="#378ADD"/><text x="1044" y="99" font-size="20" font-weight="700" fill="#E8EEF7">52%</text>
+  <text x="48" y="138" font-size="20" fill="#E8EEF7">C++</text><path d="M250 122h186.3q4 0 4 4v12q0 4 -4 4h-186.3z" fill="#378ADD"/><text x="454" y="139" font-size="20" font-weight="700" fill="#E8EEF7">13%</text>
+  <text x="48" y="178" font-size="20" fill="#E8EEF7">Python</text><path d="M250 162h156.2q4 0 4 4v12q0 4 -4 4h-156.2z" fill="#378ADD"/><text x="424" y="179" font-size="20" font-weight="700" fill="#E8EEF7">11%</text>
+  <text x="48" y="218" font-size="20" fill="#E8EEF7">C#</text><path d="M250 202h122.7q4 0 4 4v12q0 4 -4 4h-122.7z" fill="#378ADD"/><text x="391" y="219" font-size="20" font-weight="700" fill="#E8EEF7">8%</text>
+  <text x="48" y="258" font-size="20" fill="#E8EEF7">JavaScript</text><path d="M250 242h101.2q4 0 4 4v12q0 4 -4 4h-101.2z" fill="#378ADD"/><text x="369" y="259" font-size="20" font-weight="700" fill="#E8EEF7">7%</text>
+  <text x="48" y="298" font-size="20" fill="#E8EEF7">Java</text><path d="M250 282h62.6q4 0 4 4v12q0 4 -4 4h-62.6z" fill="#378ADD"/><text x="331" y="299" font-size="20" font-weight="700" fill="#E8EEF7">4%</text>
+</svg>
