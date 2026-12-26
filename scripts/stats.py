@@ -11,8 +11,8 @@ USER = "ManuelAmell"
 ROOT = Path(__file__).resolve().parent.parent
 # Notebook outputs, markup and build files drown out the actual code.
 SKIP_LANGS = {"Jupyter Notebook", "HTML", "CSS", "Makefile", "CMake", "Dockerfile", "RenderScript"}
-# Mostly challenge files written by the event, not by me.
-SKIP_REPOS = {"ctf-noche-bugena-2026"}
+# Code mostly written by others: event challenge files, a teammate's project.
+SKIP_REPOS = {"ctf-noche-bugena-2026", "Enchiladitos"}
 FONT = "'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
 
 

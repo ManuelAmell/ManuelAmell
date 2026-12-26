@@ -49,6 +49,7 @@ I'm a Systems Engineering student in Cartagena, Colombia. I build software peopl
 ![Better Auth](https://img.shields.io/badge/Better_Auth-020B1A?style=flat-square&logo=auth0&logoColor=00E5FF)
 ![Gemini](https://img.shields.io/badge/Gemini_API-020B1A?style=flat-square&logo=googlegemini&logoColor=8E75FF)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-020B1A?style=flat-square&logo=claude&logoColor=D97757)
+![MCP](https://img.shields.io/badge/MCP-020B1A?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-020B1A?style=flat-square&logo=playwright&logoColor=2EAD33)
 ![Vitest](https://img.shields.io/badge/Vitest-020B1A?style=flat-square&logo=vitest&logoColor=FCC72B)
 ![Phaser](https://img.shields.io/badge/Phaser-020B1A?style=flat-square&logo=phaser&logoColor=00E5FF)
@@ -117,16 +118,16 @@ I'm a Systems Engineering student in Cartagena, Colombia. I build software peopl
 </td>
 <td width="50%" valign="top">
 
-<a href="https://qqsi-one.vercel.app"><img src="./assets/projects/qqsi.webp" width="100%" alt="QQSI landing page: Quién quiere ser Ingeniero" /></a>
+<a href="https://github.com/ManuelAmell/Recall"><img src="./assets/projects/recall.webp" width="100%" alt="Recall panel: memory graph and a disputed fact held back for human review" /></a>
 
-### 🎓 [QQSI](https://github.com/ManuelAmell/QQSI) · [live page ↗](https://qqsi-one.vercel.app)
-**Real-time multi-screen quiz system** for the inter-faculty contest.
+### 🧠 [Recall](https://github.com/ManuelAmell/Recall)
+**Memory for AI agents you can audit, revert and trust.** Team build, Agent Memory Hackathon (DevFest Cartagena 2026); I built the core and architecture.
 
-- 📡 Auditorium, team phones and jury desk synced via Socket.IO
-- ⏱ Speed bonuses + dynamic point reassignment
-- ∑ KaTeX equations and Prism.js code questions
+- 🕸 Bi-temporal fact graph with Git-like commits, diff and revert
+- 🛡 Low-trust sources can't overwrite trusted facts (memory poisoning)
+- 🔌 MCP server, REST API and live React panel
 
-`Node.js` `Express` `Socket.IO` `Docker`
+`Python` `FastAPI` `MCP` `SQLite` `React`
 
 </td>
 </tr>
@@ -136,14 +137,23 @@ I'm a Systems Engineering student in Cartagena, Colombia. I build software peopl
 
 **More projects**
 
-- **[🚦 PeajeSys](https://github.com/ManuelAmell/PeajeSys)**: Toll-station management and revenue auditing: RFID tele-toll, dynamic rates, immutable audit trail via triggers `PostgreSQL` `C# / .NET` `TypeScript`
-- **[🛰️ Imágenes Espectrales](https://github.com/ManuelAmell/Imagenes-Espectrales)**: Material detection in hyperspectral images of Cartagena (380 bands) using spectral arc length `Python` `NumPy` `scikit-learn`
+- **[🚦 PeajeSys](https://github.com/ManuelAmell/PeajeSys)**: Toll-station management and revenue auditing, a team course project where I wrote most of the code: RFID tele-toll, dynamic rates, immutable audit trail via triggers `PostgreSQL` `C# / .NET` `TypeScript`
+- **[🛰️ Imágenes Espectrales](https://github.com/ManuelAmell/Imagenes-Espectrales)**: Material detection in hyperspectral images of Cartagena (380 bands) using spectral arc length, with Samuel Cogollo `Python` `NumPy` `scikit-learn`
 - **[🎬 AniMDB](https://github.com/ManuelAmell/animdb)**: Anime and film tracker for web and desktop, with imports from AniList, MAL, Trakt and Letterboxd `TypeScript` `SQLite` `Electron`
 - **[🌴 Conéctate Cartagena](https://github.com/ManuelAmell/Hackathon-Cursor-Conectate-Cartagena)**: Cursor Hackathon: connects young people in Cartagena with jobs, training and open calls `React 19` `Vite` `Gemini`
 - **[🚤 Tierra Bomba Lancha Racing](https://github.com/ManuelAmell/Supabase-Hackathon-3er-place)**: 3rd place, Supabase Hackathon: 2D boat racing with a live leaderboard and cloud saves `Phaser` `Supabase`
 - **[🛡️ Paladines de la Vida](https://github.com/ManuelAmell/paladines-de-la-vida)**: Social-impact platform prototype for the *Tapotón* campaign (Universidad del Atlántico) `Next.js` `shadcn/ui` `Recharts`
 - **[🎙️ SARITA](https://github.com/ManuelAmell/SARITA)**: Bilingual voice for your coding agent: a TTS hook with barge-in for the Antigravity IDE `Python` `uv`
 - **[🧩 libreuml-diagram-skill](https://github.com/ManuelAmell/libreuml-diagram-skill)**: Agent skill that turns Java projects into LibreUML class diagrams `Python` `Java`
+- **[🧱 bloques-rust](https://github.com/ManuelAmell/bloques-rust)**: Falling-blocks puzzle a friend and I are writing by hand, no AI code, to learn Rust `Rust` `Macroquad`
+
+**Team projects & open source**
+
+- **[🎓 QQSI](https://github.com/nosedimetuXD/QQSI)** · [live page ↗](https://qqsi-one.vercel.app): real-time multi-screen quiz for the inter-faculty contest, led by [Daniel](https://github.com/nosedimetuXD); I worked on game logic, timer fixes and tests `Node.js` `Socket.IO`
+- **[🏛️ CEIS HUB](https://github.com/Minogar28/CEIS_HUB)**: portal of the Systems Engineering Student Council (UdeC), led by [Minogar28](https://github.com/Minogar28); I contributed frontend modules, permissions and accessibility fixes `React 19` `Express` `PostgreSQL`
+- **[🌶️ Enchiladitos](https://github.com/nosedimetuXD/Enchiladitos)** · [live ↗](https://enchiladitos.vercel.app): POS, inventory and CRM for a snack business, led by [Daniel](https://github.com/nosedimetuXD) `React 19` `Go` `PostgreSQL`
+- **[⚡ Red Eléctrica Santander](https://github.com/ELKanica/Red_Elecrica_Santander)**: desktop app with an interactive map of Santander's transmission lines, built with Andres Ramos `Java` `Swing` `MVC`
+- **[🧩 LibreUML](https://github.com/LibreUML/LibreUML/pull/70)**: merged fix in the open-source UML editor
 
 <details>
 <summary><b>🧪 The lab: <a href="https://github.com/ManuelAmell/Programming-Exercises">Programming-Exercises</a></b> (where it all started, Apr 2025)</summary>
@@ -160,7 +170,7 @@ Programming-Exercises/
 └── HTML/         web fundamentals
 ```
 
-Also: [**AmellCode++**](https://github.com/ManuelAmell/AmellCode-), my first minimal C++ IDE (Qt · C++ · Makefile), and [**Enchiladitos**](https://github.com/ManuelAmell/Enchiladitos), a POS + CRM for a snack business (React · Supabase).
+Also: [**AmellCode++**](https://github.com/ManuelAmell/AmellCode-), my first minimal C++ IDE (Qt · C++ · Makefile).
 
 </details>
 
@@ -183,6 +193,7 @@ Also: [**AmellCode++**](https://github.com/ManuelAmell/AmellCode-), my first min
 + 1st place: CTF Noche Bug-ena 2026           → AREPATECH · Red vs Blue champions
 + 3rd place: Supabase Hackathon               → Tierra Bomba Lancha Racing
 + Cursor Hackathon builder                    → Conéctate Cartagena
++ Agent Memory Hackathon, DevFest 2026        → Recall
 + CTW Hackathon 2026                          → PhiShield
 + Tools for CEIS (Student Council, UdeC)      → CEIS_HUB · CEISync · QQSI
 + Real software for local businesses          → retail · food · fitness
@@ -208,6 +219,7 @@ Also: [**AmellCode++**](https://github.com/ManuelAmell/AmellCode-), my first min
 [~] Offensive security       web & API, crypto, reversing, attack-defense CTFs
 [~] AI agents & tooling      multi-agent orchestration, skills, LLM pipelines
 [~] C# / .NET                backend services
+[~] Rust                     ownership, types and tests, one small game
 [ ] Kubernetes               container orchestration at scale
 [ ] Distributed systems      queues, consensus, event-driven design
 ```
