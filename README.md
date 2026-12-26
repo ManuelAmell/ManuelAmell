@@ -47,14 +47,23 @@ I'm a Systems Engineering student in Cartagena, Colombia. I build software peopl
 ![Drizzle](https://img.shields.io/badge/Drizzle_ORM-020B1A?style=flat-square&logo=drizzle&logoColor=C5F74F)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-020B1A?style=flat-square&logo=socketdotio&logoColor=white)
 ![Better Auth](https://img.shields.io/badge/Better_Auth-020B1A?style=flat-square&logo=auth0&logoColor=00E5FF)
-![Gemini](https://img.shields.io/badge/Gemini_API-020B1A?style=flat-square&logo=googlegemini&logoColor=8E75FF)
-![Claude Code](https://img.shields.io/badge/Claude_Code-020B1A?style=flat-square&logo=claude&logoColor=D97757)
-![MCP](https://img.shields.io/badge/MCP-020B1A?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-020B1A?style=flat-square&logo=playwright&logoColor=2EAD33)
 ![Vitest](https://img.shields.io/badge/Vitest-020B1A?style=flat-square&logo=vitest&logoColor=FCC72B)
 ![Phaser](https://img.shields.io/badge/Phaser-020B1A?style=flat-square&logo=phaser&logoColor=00E5FF)
 ![Tailscale](https://img.shields.io/badge/Tailscale-020B1A?style=flat-square&logo=tailscale&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-020B1A?style=flat-square&logo=jupyter&logoColor=F37626)
+
+**`// ai engineering`**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-020B1A?style=flat-square&logo=claude&logoColor=D97757)
+![Codex](https://img.shields.io/badge/Codex-020B1A?style=flat-square)
+![Antigravity](https://img.shields.io/badge/Antigravity-020B1A?style=flat-square&logo=google&logoColor=8E75FF)
+![OpenCode](https://img.shields.io/badge/OpenCode-020B1A?style=flat-square)
+![Command Code](https://img.shields.io/badge/Command_Code-020B1A?style=flat-square)
+![Orca](https://img.shields.io/badge/Orca-020B1A?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-020B1A?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![LM Studio](https://img.shields.io/badge/LM_Studio-020B1A?style=flat-square)
+![Gemini API](https://img.shields.io/badge/Gemini_API-020B1A?style=flat-square&logo=googlegemini&logoColor=8E75FF)
 
 **`// security`**
 
@@ -67,6 +76,14 @@ I'm a Systems Engineering student in Cartagena, Colombia. I build software peopl
 ![ffuf](https://img.shields.io/badge/ffuf-020B1A?style=flat-square)
 
 </div>
+
+**🤖 How I work with AI**
+
+- **Multi-agent orchestration:** I run Claude Code, Codex, Antigravity, OpenCode and Command Code side by side in **Orca**, each with its own role (recon, reasoning, execution, review) and a fallback order for when one runs out of quota. We used this setup at the CTF.
+- **MCP servers:** Context7 for current docs, computer-use and cua-driver for desktop control, DaVinci Resolve for video. I also built one: [Recall](https://github.com/ManuelAmell/Recall), a memory server for agents.
+- **Skills, hooks and specs:** shared instructions across agents, reusable skills like [libreuml-diagram-skill](https://github.com/ManuelAmell/libreuml-diagram-skill), and voice hooks like [SARITA](https://github.com/ManuelAmell/SARITA).
+- **Local models:** quantized GGUF models in LM Studio, sized to fit a laptop GPU.
+- **LLMs inside products:** structured outputs, vision extraction and rule-based validation with human review.
 
 <img src="./assets/section-deployed.svg" width="100%" alt="03 // DEPLOYED" />
 
